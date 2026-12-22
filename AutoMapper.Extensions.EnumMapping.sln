@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.8.34511.84
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AutoMapper.Extensions.EnumMapping", "src\AutoMapper.Extensions.EnumMapping\AutoMapper.Extensions.EnumMapping.csproj", "{9D0DA173-4F23-4A38-B636-DD5D097CFE35}"
 EndProject
@@ -21,6 +21,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution items", "Solution 
 	EndProjectSection
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AutoMapper.Extensions.EnumMapping.Tests", "src\AutoMapper.Extensions.EnumMapping.Tests\AutoMapper.Extensions.EnumMapping.Tests.csproj", "{A954C149-0306-4235-8FCB-9FAAA9AFAB5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoMapper.Extensions.EnumMapping.Tests.AutoMapper16", "src\AutoMapper.Extensions.EnumMapping.Tests.AutoMapper16\AutoMapper.Extensions.EnumMapping.Tests.AutoMapper16.csproj", "{2A2B935D-8549-0755-8302-4223ED85275B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoMapper.Extensions.EnumMapping.Tests.AutoMapper17", "src\AutoMapper.Extensions.EnumMapping.Tests.AutoMapper17\AutoMapper.Extensions.EnumMapping.Tests.AutoMapper17.csproj", "{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -56,6 +60,30 @@ Global
 		{A954C149-0306-4235-8FCB-9FAAA9AFAB5A}.Release|x64.Build.0 = Release|Any CPU
 		{A954C149-0306-4235-8FCB-9FAAA9AFAB5A}.Release|x86.ActiveCfg = Release|Any CPU
 		{A954C149-0306-4235-8FCB-9FAAA9AFAB5A}.Release|x86.Build.0 = Release|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Debug|x64.Build.0 = Debug|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Debug|x86.Build.0 = Debug|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Release|x64.ActiveCfg = Release|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Release|x64.Build.0 = Release|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Release|x86.ActiveCfg = Release|Any CPU
+		{2A2B935D-8549-0755-8302-4223ED85275B}.Release|x86.Build.0 = Release|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Debug|x64.Build.0 = Debug|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Debug|x86.Build.0 = Debug|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Release|x64.ActiveCfg = Release|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Release|x64.Build.0 = Release|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Release|x86.ActiveCfg = Release|Any CPU
+		{2078CB3B-8F4A-54DF-A48F-7DCE3BBB9625}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

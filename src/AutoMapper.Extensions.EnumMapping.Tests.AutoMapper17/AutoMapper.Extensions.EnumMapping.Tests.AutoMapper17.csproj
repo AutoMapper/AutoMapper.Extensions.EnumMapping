@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AutoMapperTestVersion>17.*</AutoMapperTestVersion>
+  </PropertyGroup>
+
+  <Import Project="..\AutoMapper.Extensions.EnumMapping.Tests\TestProject.props" />
+
+  <ItemGroup>
+    <Compile Include="..\AutoMapper.Extensions.EnumMapping.Tests\**\*.cs" Exclude="..\AutoMapper.Extensions.EnumMapping.Tests\bin\**;..\AutoMapper.Extensions.EnumMapping.Tests\obj\**" />
+  </ItemGroup>
+</Project>
