@@ -95,3 +95,7 @@ public class MappingConfigurationsTests
     }
 }
 ```
+
+### Running the library tests
+
+Open the solution in Visual Studio and group Test Explorer by project to see the shared tests for AutoMapper 16.3.0, the latest 16.x, and the latest 17.x. The original test project uses 16.3.0; the `AutoMapper16` and `AutoMapper17` projects select the latest stable versions in their respective major versions. Each project runs on all configured test target frameworks.
